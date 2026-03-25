@@ -1,5 +1,8 @@
 # kafka-crash-course
 
+### Deploy kafka in local development
+`kubectl apply -f kafka.yaml`
+
 ### Install confluent-kafka dependency
 `pip3 install confluent-kafka`
 
